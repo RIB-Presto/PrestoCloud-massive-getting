@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PrestoCloudClientMassiveGetting": {
+      "commandName": "Project",
+      "commandLineArgs": "-s URL/webapi -i INSTANCIA -u USUARIO -p CONTRASEÑA -j \"Obra para pruebas.Presto\""
+    }
+  }                              
+}

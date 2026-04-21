@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>PrestoCloud_massive_getting</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommandLineParser" Version="2.9.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="PrestoCloudApiClient">
+      <HintPath>libraries\PrestoCloudApiClient.dll</HintPath>
+    </Reference>
+    <Reference Include="PrestoCloudJsonModel">
+      <HintPath>libraries\PrestoCloudJsonModel.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

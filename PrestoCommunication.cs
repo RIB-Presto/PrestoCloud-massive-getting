@@ -7,8 +7,6 @@ namespace Presto.Cloud.Client.MassiveGetting;
 
 internal class PrestoCommunication
 {
-  private const int MaxComInsertions = 1000;
-
   CommandLineOptions? m_Options = null;
 
   public PrestoCommunication(CommandLineOptions options)
@@ -23,7 +21,6 @@ internal class PrestoCommunication
       
     Utils.PrintInfoFormated(strMethodName);
       
-    string timeStamp = DateTime.Now.Ticks.ToString();
     string? strProjectName = m_Options!.Project;
 
     if (strProjectName == null)
@@ -70,8 +67,6 @@ internal class PrestoCommunication
         string code;
         string description;
         string nat;
-
-        string info;
 
         foreach (var row in responseRecord.val)
         {

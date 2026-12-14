@@ -1,12 +1,12 @@
 # Presto Cloud – Extracción masiva de datos (C#)
 
-Herramienta de línea de comandos en **C#** que muestra cómo realizar una **extracción masiva de registros** de una obra de **Presto Cloud** utilizando la **Presto Web API**.
+Herramienta de línea de comandos en **C#** que muestra cómo realizar una **extracción masiva de registros** de una obra de **Presto Cloud** utilizando el **Web API de Presto**.
 
 Está construida sobre el esqueleto [PrestoCloud-client-base](https://github.com/RIB-Presto/PrestoCloud-client-base) y sirve como ejemplo práctico para leer grandes volúmenes de datos con una sola llamada.
 
 ---
 
-# 🔄 Funcionamiento
+# Funcionamiento
 
 1. **Inicia sesión** en Presto Cloud con las credenciales indicadas.
 2. **Abre la obra** indicada con el parámetro `-j`.
@@ -27,11 +27,11 @@ La herramienta es de **solo lectura**: no modifica la obra.
 
 ---
 
-# ⚙️ Parámetros de línea de comandos
+# Parámetros de línea de comandos
 
 | Parámetro | Nombre largo | Descripción                       |
 | --------- | ------------ | --------------------------------- |
-| `-s`      | `--server`   | URL de la Web API                 |
+| `-s`      | `--server`   | URL del Web API                 |
 | `-i`      | `--instance` | Instancia de Presto Cloud         |
 | `-u`      | `--user`     | Usuario de Presto Cloud           |
 | `-p`      | `--password` | Contraseña del usuario            |
@@ -45,7 +45,7 @@ PrestoCloud-massive-getting.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTRAS
 
 ---
 
-# 🚀 Uso
+# Uso
 
 1. Clonar el repositorio:
 
@@ -64,7 +64,7 @@ PrestoCloud-massive-getting.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTRAS
 
 ---
 
-# 🧩 Adaptarlo a otros usos
+# Adaptarlo a otros usos
 
 * Cambiar la tabla de origen en `new DataBaseOpGetRecord("Conceptos")`.
 * Añadir campos con `SetFieldRow(new DataBaseOpField("Campo"))` y leerlos con `GetValue(fieldIndex, row, "Campo")`.
@@ -72,7 +72,7 @@ PrestoCloud-massive-getting.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTRAS
 
 ---
 
-# 📂 Estructura
+# Estructura
 
 ```
 PrestoCloud-massive-getting
@@ -90,17 +90,17 @@ PrestoCloud-massive-getting
 
 ---
 
-# 👨‍💻 Requisitos
+# Requisitos
 
 * .NET 8 SDK
-* Acceso a un servidor con **Presto Web API** (Presto Cloud)
+* Acceso a un servidor con el **Web API de Presto** (Presto Cloud)
 * Credenciales válidas y una obra existente en el servidor
 
 Dependencias NuGet: `CommandLineParser` 2.9.1 y `Newtonsoft.Json` 13.0.4.
 
 ---
 
-# 📄 Licencia
+# Licencia
 
 Publicado bajo **The Unlicense** (dominio público).
 Puedes adaptarlo y reutilizarlo según tus necesidades.

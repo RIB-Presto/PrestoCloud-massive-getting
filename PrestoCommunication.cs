@@ -84,24 +84,7 @@ internal class PrestoCommunication
 
           Console.WriteLine("{0,-20}\t{1}\t{2}", code, nat, description);          
         }
-
-        PrestoClientApiDataBaseOp dataBaseOp = new PrestoClientApiDataBaseOp(project);
-
-        DataBaseOpInsert dataBaseOpInsert = new DataBaseOpInsert("Conceptos");
-
-        for (int i = 0; i < MaxComInsertions; i++)
-        {
-          DataBaseOpInsertRow dataBaseOpInsertRow = new DataBaseOpInsertRow();
-                             
-          dataBaseOpInsertRow.AddFieldValue(new DataBaseOpFieldValue("Código" , "Code " + i));
-          dataBaseOpInsertRow.AddFieldValue(new DataBaseOpFieldValue("Resumen", "Resumen " + i));
-          dataBaseOpInsertRow.AddFieldValue(new DataBaseOpFieldValue("Nat"    , 5));
-
-          dataBaseOpInsert.SetRow(dataBaseOpInsertRow);
-        }  
-          
-        dataBaseOp.InsertRecord(dataBaseOpInsert);
-
+        
         project.Close();
       }   
       else
